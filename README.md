@@ -47,7 +47,8 @@ Linguagens, ferramentas e hardware
 
 _Em construção_
 </div>
-## Area
+
+## Área
 
 - O que estou explorando
 - Web
