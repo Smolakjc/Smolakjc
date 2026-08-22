@@ -1,9 +1,9 @@
-<div align="center"> <a href="https://github.com/SEU_USUARIO">
+<div align="center"> <a href="https://github.com/smolakjc">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:2563eb&height=210&section=header&text=Júlio%20Smolak&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20Development%20%7C%20Embedded%20Projects%20%7C%20Continuous%20Learning&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Cabeçalho do perfil de Júlio Smolak" />
 </a> <p>
   <a href="mailto:jcsmolakr@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
-  <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
-  <a href="https://gitlab.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitLab-0d1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab" /></a>
+  <a href="https://github.com/smolakjc"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+  <a href="https://gitlab.com/smolakjc"><img src="https://img.shields.io/badge/GitLab-0d1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab" /></a>
 </p> </div>   
 
 
@@ -43,22 +43,28 @@ Desenvolvimento web
 
 Linguagens, ferramentas e hardware
 
-<img src="https://skillicons.dev/icons?i=python,git,github,gitlab,vscode,arduino&theme=dark" alt="Python, Git, GitHub, GitLab, VS Code e Arduino" /> </div>
+<img src="https://skillicons.dev/icons?i=python,git,github,gitlab,vscode,arduino&theme=dark" alt="Python, Git, GitHub, GitLab, VS Code e Arduino" /> 
 
-Em construção
-
+_Em construção_
+</div>
 Área
-O que estou explorando
-Web
-Aplicações estáticas e dinâmicas com JavaScript, React e Next.js.
-Integrações
-Projetos que consomem APIs e transformam dados em experiências úteis.
-Python
-Scripts, automações e soluções para apoiar outros projetos.
+
+- O que estou explorando
+- Web
+- Aplicações estáticas e dinâmicas com JavaScript, React e Next.js.
+- Integrações
+- Projetos que consomem APIs e transformam dados em experiências úteis.
+- Python
+- Scripts, automações e soluções para apoiar outros projetos.
+  
 Embedded
-Experimentos com microcontroladores e a comunicação entre hardware e software.
+
+- Experimentos com microcontroladores e a comunicação entre hardware e software.
+  
 Workflow
-Versionamento, organização e colaboração usando GitHub e GitLab.
+
+- Versionamento, organização e colaboração usando GitHub e GitLab.
+  
 
 
 
@@ -73,7 +79,7 @@ Em breve, esta seção vai reunir os projetos que melhor representam minha evolu
 Projeto
 Descrição
 Tecnologias
-em breve
+_em breve_
 Novos projetos serão adicionados aqui.
 —
 
@@ -105,7 +111,7 @@ Estou aberto a trocar ideias sobre desenvolvimento web, APIs, microcontroladores
 
 </div> <!--
 Antes de publicar:
-  1. Troque SEU_USUARIO pelo seu usuário real do GitHub e GitLab.
+  1. Troque smolakjc pelo seu usuário real do GitHub e GitLab.
   2. Substitua a tabela de projetos pelos seus repositórios principais.
   3. Se preferir um visual totalmente estático, remova o banner capsule-render.
 -->
