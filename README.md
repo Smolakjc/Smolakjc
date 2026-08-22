@@ -16,7 +16,7 @@ Atualmente, meu trabalho se concentra em desenvolvimento web, integração com A
 
 Este perfil funciona como um registro dos meus estudos, projetos acadêmicos e experimentos — alguns mais completos, outros ainda em evolução.
 
-Plain Text
+
 
 
 ┌─ foco atual
@@ -33,7 +33,7 @@ Plain Text
 
 
 
-Stack
+##Stack
 
 <div align="center">
 
