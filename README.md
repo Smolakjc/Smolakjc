@@ -8,7 +8,7 @@
 
 
 
-whoami
+
 
 Meu nome é Júlio Smolak. Sou estudante e desenvolvedor em formação, interessado em construir projetos que aproximam software, hardware e pessoas.
 
@@ -20,10 +20,15 @@ Plain Text
 
 
 ┌─ foco atual
+
 ├── interfaces e aplicações web
+
 ├── consumo e integração de APIs
+
 ├── React e Next.js
+
 ├── automação e scripts com Python
+
 └── microcontroladores e sistemas embarcados
 
 
