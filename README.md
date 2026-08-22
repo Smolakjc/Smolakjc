@@ -1,81 +1,107 @@
-<div align="center">
-  <h1>Júlio Smolak</h1>
-  <p>Estudante de desenvolvimento web e sistemas embarcados</p>
+<div align="center"> <a href="https://github.com/SEU_USUARIO">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:2563eb&height=210&section=header&text=Júlio%20Smolak&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20Development%20%7C%20Embedded%20Projects%20%7C%20Continuous%20Learning&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Cabeçalho do perfil de Júlio Smolak" />
+</a> <p>
+  <a href="mailto:jcsmolakr@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
+  <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+  <a href="https://gitlab.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitLab-0d1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab" /></a>
+</p> </div>   
 
-  <p>
-    <a href="mailto:jcsmolakr@gmail.com">Contato</a>
-    ·
-    <a href="https://github.com/juliosmolak">GitHub</a>
-  </p>
-</div>
 
----
 
-## Sobre
+whoami
 
-Sou estudante e desenvolvedor em formação, interessado em transformar ideias em projetos funcionais. Trabalho principalmente com desenvolvimento web, integração com APIs e programação de microcontroladores.
+Meu nome é Júlio Smolak. Sou estudante e desenvolvedor em formação, interessado em construir projetos que aproximam software, hardware e pessoas.
 
-No desenvolvimento web, crio tanto aplicações estáticas quanto sistemas dinâmicos, com atenção à organização do código, responsividade e experiência de uso. Também exploro projetos que conectam software, hardware e dados — áreas que tornam cada projeto uma oportunidade de aprender algo novo.
+Atualmente, meu trabalho se concentra em desenvolvimento web, integração com APIs e projetos com microcontroladores. Gosto de entender como as coisas funcionam por trás da interface e transformar esse conhecimento em aplicações simples, funcionais e bem estruturadas.
 
-Este perfil reúne parte dos meus estudos, experimentos e projetos acadêmicos.
+Este perfil funciona como um registro dos meus estudos, projetos acadêmicos e experimentos — alguns mais completos, outros ainda em evolução.
 
-## Tecnologias
+Plain Text
 
-| Área | Tecnologias |
-|---|---|
-| Front-end | HTML, CSS, JavaScript, React, Next.js |
-| Back-end e scripts | Python, consumo e integração de APIs |
-| Hardware | Microcontroladores e sistemas embarcados |
-| Versionamento | Git, GitHub e GitLab |
 
-## O que venho desenvolvendo
+┌─ foco atual
+├── interfaces e aplicações web
+├── consumo e integração de APIs
+├── React e Next.js
+├── automação e scripts com Python
+└── microcontroladores e sistemas embarcados
 
-- Aplicações web estáticas e dinâmicas;
-- Interfaces com React e Next.js;
-- Projetos que consomem APIs externas;
-- Experimentos com microcontroladores;
-- Soluções que integram software, hardware e dados.
 
-## Ferramentas e fluxo de trabalho
 
-Meu fluxo de desenvolvimento envolve versionamento com Git e organização de projetos em plataformas como GitHub e GitLab. Utilizo o GitLab principalmente em contextos mais profissionais e o GitHub para compartilhar projetos, estudos e experimentos.
-
-## Atualmente
-
-Aprofundando meus conhecimentos em **React**, **Next.js**, **Python**, integração de APIs e desenvolvimento de projetos com microcontroladores.
-
-## Contato
-
-Se quiser trocar uma ideia sobre desenvolvimento web, sistemas embarcados ou algum projeto, entre em contato:
-
-**E-mail:** [jcsmolakr@gmail.com](mailto:jcsmolakr@gmail.com)
-
----
+Stack
 
 <div align="center">
-  <sub>Projetos, estudos e experimentos em constante evolução.</sub>
+
+Desenvolvimento web
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark" alt="HTML, CSS, JavaScript, React e Next.js" />
+
+Linguagens, ferramentas e hardware
+
+<img src="https://skillicons.dev/icons?i=python,git,github,gitlab,vscode,arduino&theme=dark" alt="Python, Git, GitHub, GitLab, VS Code e Arduino" /> </div>
+
+Em construção
+
+Área
+O que estou explorando
+Web
+Aplicações estáticas e dinâmicas com JavaScript, React e Next.js.
+Integrações
+Projetos que consomem APIs e transformam dados em experiências úteis.
+Python
+Scripts, automações e soluções para apoiar outros projetos.
+Embedded
+Experimentos com microcontroladores e a comunicação entre hardware e software.
+Workflow
+Versionamento, organização e colaboração usando GitHub e GitLab.
+
+
+
+
+Projetos selecionados
+
+
+Em breve, esta seção vai reunir os projetos que melhor representam minha evolução — com contexto, tecnologias utilizadas e o que aprendi em cada um.
+
+<div align="center">
+
+Projeto
+Descrição
+Tecnologias
+em breve
+Novos projetos serão adicionados aqui.
+—
+
+
+
+
 </div>
 
-<!--
-  Dica: adicione aqui os links dos seus principais projetos quando quiser destacá-los.
+Como trabalho
+
+Prefiro aprender construindo. Começo pela compreensão do problema, divido a solução em partes menores e evoluo o projeto de forma incremental. No processo, valorizo código legível, versionamento consistente e documentação suficiente para que outra pessoa consiga entender o que foi feito.
+
+Uso o GitHub para compartilhar estudos e projetos públicos, enquanto o GitLab faz parte principalmente do meu fluxo em contextos profissionais.
+
+Vamos conversar?
+
+Estou aberto a trocar ideias sobre desenvolvimento web, APIs, microcontroladores e projetos acadêmicos.
+
+<div align="center"> <a href="mailto:jcsmolakr@gmail.com">
+<img src="https://img.shields.io/badge/jcsmolakr%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Enviar e-mail para Júlio Smolak" />
+</a>
+
+
+
+
+
+
+<sub>Construindo, testando e aprendendo — um projeto de cada vez.</sub>
+
+</div> <!--
+Antes de publicar:
+  1. Troque SEU_USUARIO pelo seu usuário real do GitHub e GitLab.
+  2. Substitua a tabela de projetos pelos seus repositórios principais.
+  3. Se preferir um visual totalmente estático, remova o banner capsule-render.
 -->
 
-[![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)](https://www.python.org/)
-[![GitLab](https://img.shields.io/badge/GitLab-0d1117?style=flat-square&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/)
-
-<!-- Referências das tecnologias: documentação oficial vinculada nos próprios badges. -->
-
-[1]: https://developer.mozilla.org/docs/Web/JavaScript "MDN Web Docs — JavaScript"
-[2]: https://react.dev/ "React — documentação oficial"
-[3]: https://nextjs.org/ "Next.js — documentação oficial"
-[4]: https://www.python.org/ "Python — site oficial"
-[5]: https://gitlab.com/ "GitLab — site oficial"
-[6]: https://github.com/ "GitHub — site oficial"
-
-## Referências
-
-[1] [2] [3] [4] [5] [6]
