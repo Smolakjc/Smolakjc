@@ -47,7 +47,7 @@ Linguagens, ferramentas e hardware
 
 _Em construção_
 </div>
-Área
+## Área
 
 - O que estou explorando
 - Web
@@ -57,11 +57,11 @@ _Em construção_
 - Python
 - Scripts, automações e soluções para apoiar outros projetos.
   
-Embedded
+### Embedded
 
 - Experimentos com microcontroladores e a comunicação entre hardware e software.
   
-Workflow
+### Workflow
 
 - Versionamento, organização e colaboração usando GitHub e GitLab.
   
@@ -69,7 +69,7 @@ Workflow
 
 
 
-Projetos selecionados
+## Projetos selecionados
 
 
 Em breve, esta seção vai reunir os projetos que melhor representam minha evolução — com contexto, tecnologias utilizadas e o que aprendi em cada um.
@@ -88,7 +88,7 @@ Novos projetos serão adicionados aqui.
 
 </div>
 
-Como trabalho
+## Como trabalho
 
 Prefiro aprender construindo. Começo pela compreensão do problema, divido a solução em partes menores e evoluo o projeto de forma incremental. No processo, valorizo código legível, versionamento consistente e documentação suficiente para que outra pessoa consiga entender o que foi feito.
 
