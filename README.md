@@ -33,7 +33,7 @@ Este perfil funciona como um registro dos meus estudos, projetos acadêmicos e e
 
 
 
-##Stack
+## Stack
 
 <div align="center">
 
