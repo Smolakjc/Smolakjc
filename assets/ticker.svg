@@ -1,0 +1,115 @@
+<svg width="880" height="44" viewBox="0 0 880 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stack principal: Next.js, TypeScript, ESP8266 C++ OTA, InSAR Radar, Firebase RTDB, Neon Postgres, tRPC, Drizzle, Cheerio, Discord.js, Gemini AI, Python ev3dev2">
+  <defs>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1116" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0E1116" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1116" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E1116" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="0.5" y="0.5" width="879" height="43" rx="8"/>
+    </clipPath>
+    <style>
+      .item {
+        font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #94A0B8;
+        letter-spacing: 0.1em;
+      }
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-1640px); }
+      }
+      .track {
+        animation: marquee 28s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#tickerClip)">
+    <rect width="880" height="44" fill="#0E1116"/>
+
+    <g class="track">
+      <!-- Copy 1 (total width = 1640px) -->
+      <g transform="translate(0, 0)">
+        <circle cx="16" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="30" y="26" class="item">NEXT.JS</text>
+
+        <circle cx="112" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="126" y="26" class="item">TYPESCRIPT</text>
+
+        <circle cx="236" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="250" y="26" class="item">ESP8266 / C++ OTA</text>
+
+        <circle cx="412" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="426" y="26" class="item">INSAR RADAR</text>
+
+        <circle cx="542" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="556" y="26" class="item">FIREBASE RTDB</text>
+
+        <circle cx="688" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="702" y="26" class="item">NEON POSTGRES</text>
+
+        <circle cx="836" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="850" y="26" class="item">TRPC + DRIZZLE</text>
+
+        <circle cx="990" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="1004" y="26" class="item">CHEERIO SCRAPING</text>
+
+        <circle cx="1164" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="1178" y="26" class="item">DISCORD.JS GITOPS</text>
+
+        <circle cx="1342" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="1356" y="26" class="item">GEMINI AI SDK</text>
+
+        <circle cx="1484" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="1498" y="26" class="item">PYTHON EV3DEV2</text>
+      </g>
+
+      <!-- Copy 2 for seamless loop -->
+      <g transform="translate(1640, 0)">
+        <circle cx="16" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="30" y="26" class="item">NEXT.JS</text>
+
+        <circle cx="112" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="126" y="26" class="item">TYPESCRIPT</text>
+
+        <circle cx="236" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="250" y="26" class="item">ESP8266 / C++ OTA</text>
+
+        <circle cx="412" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="426" y="26" class="item">INSAR RADAR</text>
+
+        <circle cx="542" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="556" y="26" class="item">FIREBASE RTDB</text>
+
+        <circle cx="688" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="702" y="26" class="item">NEON POSTGRES</text>
+
+        <circle cx="836" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="850" y="26" class="item">TRPC + DRIZZLE</text>
+
+        <circle cx="990" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="1004" y="26" class="item">CHEERIO SCRAPING</text>
+
+        <circle cx="1164" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="1178" y="26" class="item">DISCORD.JS GITOPS</text>
+
+        <circle cx="1342" cy="22" r="2.5" fill="#00E5FF"/>
+        <text x="1356" y="26" class="item">GEMINI AI SDK</text>
+
+        <circle cx="1484" cy="22" r="2.5" fill="#D4FF00"/>
+        <text x="1498" y="26" class="item">PYTHON EV3DEV2</text>
+      </g>
+    </g>
+
+    <!-- Soft edge fades -->
+    <rect x="0" y="0" width="64" height="44" fill="url(#fadeLeft)"/>
+    <rect x="816" y="0" width="64" height="44" fill="url(#fadeRight)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="43" rx="8" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+</svg>
