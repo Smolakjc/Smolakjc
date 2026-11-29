@@ -7,7 +7,7 @@
   <br />
 
   <p>
-    <a href="https://smolak.vercel.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-SMOLAK.VERCEL.APP-D4FF00?style=for-the-badge&labelColor=0E1116" alt="Portfólio smolak.vercel.app" /></a>
+    <a href="https://jsmolak.dev"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-SMOLAK.VERCEL.APP-D4FF00?style=for-the-badge&labelColor=0E1116" alt="Portfólio jsmolak.dev" /></a>
     <a href="https://www.linkedin.com/in/smolak/"><img src="https://img.shields.io/badge/LINKEDIN-0E1116?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" /></a>
     <a href="https://gitlab.com/smolakjc"><img src="https://img.shields.io/badge/GITLAB-0E1116?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab" /></a>
     <a href="mailto:jcsmolakr@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-0E1116?style=for-the-badge&logo=gmail&logoColor=F3F5F8" alt="E-mail" /></a>
